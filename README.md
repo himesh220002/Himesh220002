@@ -9,7 +9,9 @@
 # 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/fq23A7QY) 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/himesh-satyam/) 
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:satyamhimesh@gmail.com) 
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:satyamhimesh@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-green?logo=whatsapp&logoColor=white)](https://wa.me/918105542318?text=Hello%2C%20I%20viewed%20your%20profile%20and%20would%20like%20to%20discuss%20a%20potential%20collaboration%20on%20a%20specific%20project.)
+
 
 
 # 💻 Tech Stack
